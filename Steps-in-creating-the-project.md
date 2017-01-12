@@ -15,8 +15,11 @@
 7. For products page, we are using AngularJS. It is a structural framework for dynamic web applications. We also create a Model class for products which will contain data about all the products. Java object will be converted to AngularJS using the JSON converter i.e gson which is finally displayed on the view page.
 
 8. Create a new xml file for configuring hibernate in the application. For this, we create majorly 3 beans i.e.-
+
 (i)   DataSource: It will contain details about Database connection
+
 (ii)  SessionFactory: It is responsible for automatically generating session objects.
+
 (iii) TransactionManager: It is responsible for all the transactions.
 
 9. Create a new package in Java Resources for DAO. Create a new interface ProductDAO inside that package and provide some methods for manipulating the products data.

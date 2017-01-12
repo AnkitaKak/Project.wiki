@@ -4,8 +4,11 @@ Bootstrap is a free and open-source front-end web framework for designing websit
 
 Uses:-
 1. Easy to use
+
 2. Responsive Features
+
 3. Mobile-first approach
+
 4. Browser compatibility
 
 

@@ -22,5 +22,6 @@ Frameworks and tools used:
 7. Restful Web Services
 
 
+
 The project is a Spring MVC based application. Spring framework is an free & open source. Java framework enhances developer's productivity. 
 Spring MVC is a web application development framework based on MVC guidelines. It becomes developer's first choice because of its support for Inversion of Control (or, the Dependency Injection).  
